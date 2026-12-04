@@ -171,6 +171,6 @@ https://github.com/sebets1/YouWissKommKomm-Erstellung-eines-Korpus-von-YouTube-W
 
 
 ---------
-Zuletzt aktualisiert: 26.10.2026
+Zuletzt aktualisiert: 04.12.2026
 
-Seraina Betschart
+Seraina Betschart & Gunilla Kaibel
