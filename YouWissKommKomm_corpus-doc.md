@@ -161,7 +161,9 @@ Dadurch können Konversationen mit erkannten Fehlern bei Bedarf einfach identifi
 
 ## Publikationen
 
-[folgt]
+Kaibel (eingereicht): „kein hass sondern ernstgemeinte frage“ – Formen und Funktionen metapragmatischer Verstehenslenkung in Online-Diskussionen
+ 
+Kaibel (eingereicht): „Mal ne ernstgemeinte Frage:“ Kann man Verstehen lenken und damit polarisierte Online-Diskussionen deeskalieren?
 
 ## Code
 Die Skripte für das Scraping, Aufbereitung und Verarbeitung der Daten befinden sich in folgendem Repository:
@@ -171,6 +173,6 @@ https://github.com/sebets1/YouWissKommKomm-Erstellung-eines-Korpus-von-YouTube-W
 
 
 ---------
-Zuletzt aktualisiert: 04.12.2026
+Zuletzt aktualisiert: 11.12.2026
 
 Seraina Betschart & Gunilla Kaibel
